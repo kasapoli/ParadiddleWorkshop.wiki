@@ -1,0 +1,6 @@
+* [Home](Home)
+* [Installation](Installation)
+* [Getting Started](Getting-Started)
+* [Your First Mod](Your-First-Mod)
+* [Accessing Core Features](Accessing-Core-Features)
+* [Custom Drums](Custom Drums)
