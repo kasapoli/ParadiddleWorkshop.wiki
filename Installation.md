@@ -5,5 +5,5 @@ Please beware that installing and getting started with the source build is recom
 Some limitations apply for the mod developers who opt for binary version regarding material creation and compatibility. See [Limitations](Limitations) for more details.
 
 Follow the links below to get started with the installation process:
-* [Unreal Engine 5.4 (Binary Version)](Installation/UnrealEngine_54)
-* [Unreal Engine 5.4 (Source Version-Meta Fork)](Installation/UnrealEngine_54_Source)
+* [Unreal Engine 5.4 (Binary Version)](UnrealEngine_54)
+* [Unreal Engine 5.4 (Source Version-Meta Fork)](UnrealEngine_54_Source)
