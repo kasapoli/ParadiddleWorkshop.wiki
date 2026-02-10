@@ -24,7 +24,9 @@ In the details panel of this asset, set the following settings:
 
 You can actually package your mod at this stage and use it! You can test functionality by spawning a simple actor in the InitModFromMain function of your manager actor. 
 
-Use shipping configuration for packaging and package your project. Once the packaging process is complete, navigate to ProjectDirectory/ParadiddleWorkshop/Saved/StagedBuilds/Windows(or Android)/ParadiddleWorkshop/Content/Paks and find the .pak file that has the same chunk id with the one you have set for your data asset label. Rename this .pak file to MyWonderfulMod.pak and move it to Documents/Paradiddle/Mods/MyWonderfulMod directory. 
+Use shipping configuration for packaging and package your project. Once the packaging process is complete, navigate to ProjectDirectory/ParadiddleWorkshop/Saved/StagedBuilds/Windows(or Android)/ParadiddleWorkshop/Content/Paks and find the .pak file that has the same chunk id with the one you have set for your data asset label. 
+
+Rename this .pak file to MyWonderfulMod.pak and move it to Documents/Paradiddle/Mods/MyWonderfulMod directory for Windows and sdcard/Paradiddle/Mods/MyWonderfulMod for Android. 
 
 Now, your mod should appear in the Paradiddle's menu!
 
